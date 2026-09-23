@@ -506,6 +506,7 @@ public void pattern8(int n){
         }
     }
 
+
     public static void main(String[] args){
         Solution sl = new Solution();
         sl.pattern1(5);
